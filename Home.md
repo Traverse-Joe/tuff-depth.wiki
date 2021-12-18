@@ -6,7 +6,7 @@ To add a custom spawn for a mob you will need to create a `json` file and place 
 ## Mandatory 
 the `entity` is where you specify the entity type these conditions with take in.
 `conditions` is where you specify the different conditions to do the spawning and the modifiers that are applied
-`minYLevel` is the minimum Y Level the `entity` can spawn at. The `maxYLevel` is just like the `minYLevel` but its the Maximum Y Level that the `entity` can spawn at. `damageMultipler` is the Damage Multiplier that the base damage of the `entity` will do damage. `healthMultiplier` is the multiplier for the `entity`. 
+`minYLevel` is the minimum Y Level the `entity` can spawn at. The `maxYLevel` is just like the `minYLevel` but its the Maximum Y Level that the `entity` can spawn at. `damageMultipler` is the Damage Multiplier that the base damage of the `entity` will do damage. `healthMultiplier` is the multiplier for the `entity` **NOTE: the minY and maxY have to be different for each condition they cannot be the same value the rest can be**. 
 
 ## Optional
 There are optional things you can add to the `entity` conditions for the spawning. The `potionEffect` is where you specify the type of Potion Effect the `entity` will do to the player if hit. Here you can specify the `potion` which is its name. `applifier` which is what level of potion it will be. Lastly you can specify the `duration` which is the time the `potionEffect` will be applied in ticks. _Remember 20 ticks is 1 second in game_ 
@@ -16,12 +16,14 @@ There are optional things you can add to the `entity` conditions for the spawnin
 {
   "entity": "minecraft:zombie",
   "conditions": [
+///Condition #1
     {
       "minYLevel": -31,
       "maxYLevel": 0,
       "damageMultiplier": 1.5,
       "healthMultiplier": 2.0
     },
+///Conditon #2
     {
       "minYLevel": -64,
       "maxYLevel": -32,
