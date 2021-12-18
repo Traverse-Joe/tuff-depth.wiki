@@ -1,4 +1,4 @@
-# Tuff Depth
+# [Tuff Depth](https://www.curseforge.com/minecraft/mc-mods/tuff-depth)
 This is a mod to make the lower depth of the below 0 Y levels more challenging.
 ## How to structure your json and where to put it.
 To add a custom spawn for a mob you will need to create a `json` file and place it in `data/tuffdepth/modifiers` here you can create custom conditons and values for the mod specified the example json is the `zombie.json`
