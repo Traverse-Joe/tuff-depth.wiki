@@ -23,7 +23,7 @@ There are optional things you can add to the `entity` conditions for the spawnin
       "damageMultiplier": 1.5,
       "healthMultiplier": 2.0
     },
-///Conditon #2
+///Condition #2
     {
       "minYLevel": -64,
       "maxYLevel": -32,
